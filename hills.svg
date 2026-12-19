@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-labelledby="title">
+  <title id="title">Sunrise over layers of green hills</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f9e4ca"/>
+      <stop offset="1" stop-color="#ffbe88"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v210H0z"/>
+    <circle cx="826" cy="99" r="69" fill="#fff6d4"/>
+    <path fill="#dc9970" d="M0 92Q148 55 268 108L452 76Q474 72 498 83L605 106L714 89L790 113L912 93L1040 117L1200 62V210H0Z"/>
+    <path fill="#93947c" d="M0 52L140 83L191 75L294 113L442 96L603 138L756 109L866 128L1009 81L1092 87L1200 44V210H0Z"/>
+    <path fill="#4c7568" d="M0 74Q125 86 237 132Q318 156 465 126Q513 116 620 154L762 163Q874 123 931 124L1200 73V210H0Z"/>
+    <path fill="#23544e" d="M0 128Q105 97 229 145T481 170Q601 144 710 176Q825 190 1030 124L1200 110V210H0Z"/>
+    <path fill="#0c3535" d="M0 144Q146 139 253 173T575 193Q722 174 849 185Q955 193 1081 150L1200 134V210H0Z"/>
+    <g fill="none" stroke="#244741" stroke-width="2.4" stroke-linecap="round">
+      <path d="M314 46q10 -1 16 7q6 -10 17 -11M362 63q7 0 11 5q4 -7 11 -8M272 66q6 0 10 5q4 -7 10 -8"/>
+    </g>
+  </g>
+</svg>
